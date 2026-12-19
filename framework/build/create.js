@@ -19,6 +19,7 @@ export const ATTRIBUTION = "Made with the Trellis framework.";
 // Framework-only material that a created project does not take, including
 // this command and its tests: a project is made from the framework repository.
 const LEFT_OUT = [
+  /^CLAUDE\.md$/,
   /^docs\/framework\//,
   /^docs\/adr-[^/]*\.md$/,
   /^docs\/sync-engine-test-spec\.md$/,
